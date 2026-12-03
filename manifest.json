@@ -4,5 +4,11 @@
   "file": "myungbang-dictionary-38.sqlite3",
   "size": 87511040,
   "sha256": "c2e28d3cf82d5a503eb11cc8779c8fec951d5d862cf33a9cb94a1518257d7956",
-  "publishedOn": "2026-12-04"
+  "publishedOn": "2026-12-04",
+  "regulationRoster": {
+    "revision": 1,
+    "file": "regulation-roster-1.json",
+    "size": 27419,
+    "sha256": "fc5bb9a61e2eb082d907043549160cf7b35ca4657dc4aca2d89af43077525115"
+  }
 }
