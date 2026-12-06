@@ -6,9 +6,9 @@
   "sha256": "c2e28d3cf82d5a503eb11cc8779c8fec951d5d862cf33a9cb94a1518257d7956",
   "publishedOn": "2026-12-04",
   "regulationRoster": {
-    "revision": 1,
-    "file": "regulation-roster-1.json",
-    "size": 27419,
-    "sha256": "fc5bb9a61e2eb082d907043549160cf7b35ca4657dc4aca2d89af43077525115"
+    "revision": 2,
+    "file": "regulation-roster-2.json",
+    "size": 27629,
+    "sha256": "a9cabe39e16e6fd2cb4f181f1caca620f059a65566ee33508fc3665db7c812a7"
   }
 }
