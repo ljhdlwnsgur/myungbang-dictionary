@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "version": 38,
-  "file": "myungbang-dictionary-38.sqlite3",
-  "size": 87511040,
-  "sha256": "c2e28d3cf82d5a503eb11cc8779c8fec951d5d862cf33a9cb94a1518257d7956",
-  "publishedOn": "2026-12-04",
+  "version": 39,
+  "file": "myungbang-dictionary-39.sqlite3",
+  "size": 87527424,
+  "sha256": "4b279f47f3923f13556afa673215fc61f56dbfe16b84206a9db402dc188d3945",
+  "publishedOn": "2026-12-14",
   "regulationRoster": {
     "revision": 2,
     "file": "regulation-roster-2.json",
